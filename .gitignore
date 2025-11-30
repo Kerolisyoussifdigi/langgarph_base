@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+env/
+
+# VSCode
+.vscode/
+
+# Python packaging
+dist/
+build/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

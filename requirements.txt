@@ -1,0 +1,4 @@
+# Optional flat requirements for pip users
+pydantic>=1.10
+fastapi>=0.95
+uvicorn[standard]>=0.23
